@@ -1,0 +1,505 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+body{
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: linear-gradient(135deg,#1e2527,#2c3538);
+  color: white;
+  overflow-x: hidden;
+  display: grid;
+  grid-template-rows: auto 1fr auto;
+  min-height: 100vh;
+}
+
+
+
+nav{
+
+display: flex;
+justify-content: space-between;
+align-items: center;
+padding: 20px 8%;
+background: rgba(30, 34, 39, 0.9);
+border-bottom: 1px solid limegreen;
+position: sticky;
+top: 0;
+z-index: 1000;
+backdrop-filter: blur(10px);
+
+}
+
+
+.myLogo img{
+    width: 130px;
+    filter: drop-shadow(0 0 10px limegreen);
+    -webkit-filter: drop-shadow(0 0 10px limegreen);
+    cursor: pointer;
+    transition: all 0.4s ease;
+    -webkit-transition: all 0.4s ease;
+    -moz-transition: all 0.4s ease;
+    -ms-transition: all 0.4s ease;
+    -o-transition: all 0.4s ease;
+}
+
+
+.myLogo img:hover{
+    transform: scale(1.05) translateY(-2px);
+    -webkit-transform: scale(1.05) translateY(-2px);
+    -moz-transform: scale(1.05) translateY(-2px);
+    -ms-transform: scale(1.05) translateY(-2px);
+    -o-transform: scale(1.05) translateY(-2px);
+    filter: drop-shadow(0 0 10px blue);
+    -webkit-filter: drop-shadow(0 0 10px blue);
+}
+
+
+.nav-links{
+    display: flex;
+    gap: 25px;
+}
+
+.nav-links ul li{
+    list-style: none;
+    margin: 5px;
+    transition: all 0.4s ease;
+    -webkit-transition: all 0.4s ease;
+    -moz-transition: all 0.4s ease;
+    -ms-transition: all 0.4s ease;
+    -o-transition: all 0.4s ease;
+}
+
+.nav-links a{
+    color: white;
+    font-size: 1rem;
+    text-decoration: none;
+    transition: all 0.4s ease;
+    -webkit-transition: all 0.4s ease;
+    -moz-transition: all 0.4s ease;
+    -ms-transition: all 0.4s ease;
+    -o-transition: all 0.4s ease;
+    filter: drop-shadow(1px 1px 5px green);
+    -webkit-filter: drop-shadow(1px 1px 5px green);
+}
+
+.nav-links ul li a:hover{
+    color: green;
+}
+
+
+.nav-links ul li:hover{
+    transform: scale(1.1);
+    -webkit-transform: scale(1.1);
+    -moz-transform: scale(1.1);
+    -ms-transform: scale(1.1);
+    -o-transform: scale(1.1);
+}
+
+
+
+.container{
+    display: grid;
+    grid-template-areas: "left right";
+    grid-template-columns: 1fr 1fr;
+    gap: 30px;
+    padding: 100px 8% 38px;
+    animation: fadeIn 1s ease-in-out;
+    -webkit-animation: fadeIn 1s ease-in-out;
+}
+
+
+.column-1{
+    grid-area: left;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+
+
+.column-2{
+    grid-area: right;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+
+
+h1{
+    font-size: 3.4rem;
+    margin-bottom: 20px;
+    line-height: 1.1;
+    transition: all 0.5s ease;
+    -webkit-transition: all 0.5s ease;
+    -moz-transition: all 0.5s ease;
+    -ms-transition: all 0.5s ease;
+    -o-transition: all 0.5s ease;
+}
+
+
+
+h1:hover{
+    color: green;
+    cursor: pointer;
+    transform: scale(1.02) translateY(-2px);
+    -webkit-transform: scale(1.02) translateY(-2px);
+    -moz-transform: scale(1.02) translateY(-2px);
+    -ms-transform: scale(1.02) translateY(-2px);
+    -o-transform: scale(1.02) translateY(-2px);
+}
+
+h1:hover::after{
+    content: "👌";
+}
+
+
+
+p{
+    font-size: 18px;
+    line-height: 1.5;
+    margin-bottom: 20px;
+    transition: all 0.5s ease;
+    -webkit-transition: all 0.5s ease;
+    -moz-transition: all 0.5s ease;
+    -ms-transition: all 0.5s ease;
+    -o-transition: all 0.5s ease;
+}
+
+p:hover{
+color: green;
+cursor: pointer;
+}
+
+
+.price{
+    display: flex;
+    align-items: baseline;
+    gap: 10px;
+    margin-bottom: 15px;
+    cursor: pointer;
+}
+
+
+.price h2{
+    color: #ff4c4c;
+    font-size: 32px;
+    transition: all .5s ease;
+    -webkit-transition: all .5s ease;
+    -moz-transition: all .5s ease;
+    -ms-transition: all .5s ease;
+    -o-transition: all .5s ease;
+}
+
+.price h2:hover{
+    color: green;
+    transform: scale(1.1) translateY(-2px);
+    -webkit-transform: scale(1.1) translateY(-2px);
+    -moz-transform: scale(1.1) translateY(-2px);
+    -ms-transform: scale(1.1) translateY(-2px);
+    -o-transform: scale(1.1) translateY(-2px);
+}
+
+
+
+.price del{
+    color: #888;
+    font-size: 20px;
+    margin-bottom: 20px;
+    transition: all .5s ease;
+    -webkit-transition: all .5s ease;
+    -moz-transition: all .5s ease;
+    -ms-transition: all .5s ease;
+    -o-transition: all .5s ease;
+}
+
+
+
+.price del:hover{
+    transform: scale(1.05) translateY(-2px);
+    -webkit-transform: scale(1.05) translateY(-2px);
+    -moz-transform: scale(1.05) translateY(-2px);
+    -ms-transform: scale(1.05) translateY(-2px);
+    -o-transform: scale(1.05) translateY(-2px);
+}
+
+
+.price del:hover::after{
+    content: "😁";
+}
+
+
+.stars{
+    color: gold;
+    font-size: 20px;
+    margin-bottom: 20px;
+    cursor: pointer;
+    transition: all .5s ease;
+    -webkit-transition: all .5s ease;
+    -moz-transition: all .5s ease;
+    -ms-transition: all .5s ease;
+    -o-transition: all .5s ease;
+}
+
+.stars:hover{
+color: green;
+}
+
+
+.stars:hover::after{
+    content: "😲";
+}
+
+
+.buttons{
+    display: flex;
+    flex-wrap: wrap;
+    margin-bottom: 15px;
+}
+
+
+.buttons button,.buttons a{
+    background: linear-gradient(45deg, #ff4c4c, #c40000);
+    color: white;
+    padding: 14px 32px;
+    border: none;
+    border-radius: 8px;
+    -webkit-border-radius: 8px;
+    -moz-border-radius: 8px;
+    -ms-border-radius: 8px;
+    -o-border-radius: 8px;
+    font-size: 16px;
+    margin-right: 10px;
+    text-decoration: none;
+    cursor: pointer;
+    transition: all .4s ease;
+    -webkit-transition: all .4s ease;
+    -moz-transition: all .4s ease;
+    -ms-transition: all .4s ease;
+    -o-transition: all .4s ease;
+}
+
+
+.buttons button:hover, .buttons a:hover{
+    background: linear-gradient(45deg, #900, #600);
+    transform: scale(1.05) translateY(-3px);
+    -webkit-transform: scale(1.05) translateY(-3px);
+    -moz-transform: scale(1.05) translateY(-3px);
+    -ms-transform: scale(1.05) translateY(-3px);
+    -o-transform: scale(1.05) translateY(-3px);
+}
+
+
+.colors{
+    display: flex;
+    gap: 12px;
+    margin: 20px 0;
+}
+
+
+
+.color-btn{
+    width: 28px;
+    height: 28px;
+    border-radius: 50%;
+    -webkit-border-radius: 50%;
+    -moz-border-radius: 50%;
+    -ms-border-radius: 50%;
+    -o-border-radius: 50%;
+    border: 2px solid white;
+    cursor: pointer;
+    transition: all .5s ease;
+    -webkit-transition: all .5s ease;
+    -moz-transition: all .5s ease;
+    -ms-transition: all .5s ease;
+    -o-transition: all .5s ease;
+}
+
+
+.color-btn:hover{
+    transform: scale(1.2);
+    -webkit-transform: scale(1.2);
+    -moz-transform: scale(1.2);
+    -ms-transform: scale(1.2);
+    -o-transform: scale(1.2);
+}
+
+
+.color-btn.active{
+    box-shadow: 2px 2px 5px green;
+}
+
+
+.feature-image img{
+    width: 80%;
+    transform: rotate(-15deg);
+    -webkit-transform: rotate(-15deg);
+    -moz-transform: rotate(-15deg);
+    -ms-transform: rotate(-15deg);
+    -o-transform: rotate(-15deg);
+    transition: all .5s ease;
+    -webkit-transition: all .5s ease;
+    -moz-transition: all .5s ease;
+    -ms-transition: all .5s ease;
+    -o-transition: all .5s ease;
+}
+
+
+.feature-image img:hover{
+    transform: rotate(0) scale(1.05);
+    -webkit-transform: rotate(0) scale(1.05);
+    -moz-transform: rotate(0) scale(1.05);
+    -ms-transform: rotate(0) scale(1.05);
+    -o-transform: rotate(0) scale(1.05);
+}
+
+
+
+.small-img-wrapper{
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    margin-top: 30px;
+    flex-wrap: wrap;
+}
+
+
+.small-img{
+    width: 80px;
+    height: 80px;
+    background: #333;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 8px;
+    -webkit-border-radius: 8px;
+    -moz-border-radius: 8px;
+    -ms-border-radius: 8px;
+    -o-border-radius: 8px;
+    cursor: pointer;
+    transition: all.5s ease;
+    -webkit-transition: all.5s ease;
+    -moz-transition: all.5s ease;
+    -ms-transition: all.5s ease;
+    -o-transition: all.5s ease;
+}
+
+
+.small-img img{
+    width: 60px;
+}
+
+
+.small-img:hover{
+    background: #555;
+    transform: scale(1.1);
+    -webkit-transform: scale(1.1);
+    -moz-transform: scale(1.1);
+    -ms-transform: scale(1.1);
+    -o-transform: scale(1.1);
+    border: 1px solid green;
+}
+
+
+
+footer{
+    background: #2c3538;
+    text-align: center;
+    padding: 20px;
+    border: 1px solid limegreen;
+    font-size: 14px;
+    border-radius: 5px;
+    -webkit-border-radius: 5px;
+    -moz-border-radius: 5px;
+    -ms-border-radius: 5px;
+    -o-border-radius: 5px;
+}
+
+
+.alert{
+    position: fixed;
+    bottom: 20px;
+    right: -300px;
+    background: #2c3538;
+    padding: 15px 25px;
+    border-radius: 8px;
+    -webkit-border-radius: 8px;
+    -moz-border-radius: 8px;
+    -ms-border-radius: 8px;
+    -o-border-radius: 8px;
+    color: white;
+    font-size: 16px;
+    border-left: 4px solid limegreen;
+    transition: all .5s ease;
+    -webkit-transition: all .5s ease;
+    -moz-transition: all .5s ease;
+    -ms-transition: all .5s ease;
+    -o-transition: all .5s ease;
+}
+
+
+.alert.show{
+    right: 30px;
+}
+
+
+
+@media (max-width: 768px) {
+
+    .container{
+        grid-template-areas:"left" "right";
+        grid-template-columns: 1fr;
+        padding: 60px 5% 30px;
+        text-align: center;
+    }
+
+
+    h1{
+        font-size: 2.2rem;
+    }
+
+    .nav-links a{
+        font-size: 18px;
+    }
+
+
+    .column-1{
+        align-items: center;
+    }
+    
+}
+
+
+@keyframes fadeIn {
+    
+    from{
+        opacity: 0;
+        transform: translateY(-30px);
+        -webkit-transform: translateY(-30px);
+        -moz-transform: translateY(-30px);
+        -ms-transform: translateY(-30px);
+        -o-transform: translateY(-30px);
+}
+
+
+     to{
+        opacity: 1;
+        transform: translateY(0);
+        -webkit-transform: translateY(0);
+        -moz-transform: translateY(0);
+        -ms-transform: translateY(0);
+        -o-transform: translateY(0);
+}
+}
+
+
+
+
+
+
+
+
+

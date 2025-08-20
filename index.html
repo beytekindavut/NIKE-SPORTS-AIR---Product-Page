@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NIKE SPORTS AIR - Product Page</title>
+   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" />
+   <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    
+   
+   <nav>
+
+    <div class="myLogo">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/a/a6/Logo_NIKE.svg" alt="logo">
+    </div>
+
+    <div class="nav-links">
+
+        <ul>
+            <li><a href="#"><i class="fas fas fa-search"></i> Search</a></li>
+            <li><a href="#"><i class="gas fas fa-shopping-bag"></i> Shopping Bag</a></li>
+            <li><a href="#"><i class="fas fa-bars"></i> Bar</a></li>
+        </ul>
+
+    </div>
+
+   </nav>   
+
+
+   <div class="container">
+
+    <div class="column-1">
+
+    <h1>NIKE<br />SPORTS AIR</h1>
+    <p>Yeni nesil ayakkabı teknolojisiyle buluşun. Hafif, konforlu ve şık.</p>
+
+    <div class="price">
+        <h2>$150</h2>
+        <del>$250</del>
+    </div>
+
+
+    <div class="stars">
+        ★★★★☆ (124 Değerlendirme)
+    </div>
+     
+
+    <div class="colors">
+        <div class="color-btn" style="background: red;" onclick="selectColor(this)"></div>
+        <div class="color-btn" style="background: blue;" onclick="selectColor(this)"></div>
+        <div class="color-btn" style="background: black;" onclick="selectColor(this)"></div>
+        <div class="color-btn" style="background:green;" onclick="selectColor(this)"></div>
+    </div>
+
+
+    <div class="buttons">
+        <button onclick="addToCart()">ADD TO CART</button>
+        <a href="#">CATEGORIES</a>
+    </div>
+
+    </div>
+
+
+    <div class="column-2">
+
+        <div class="feature-image">
+                <img src="https://static.nike.com/a/images/t_prod/w_1920,c_limit,f_auto,q_auto/78e1b3f1-1f93-4a16-89da-2ec7d2a5f3e2/air-jordan-1-retro-high-og-shoes.png" alt="shoe"  id="mainShoe" />
+        </div>
+
+
+        <div class="small-img-wrapper">
+              <div class="small-img" onclick="changeShoe('https://static.nike.com/a/images/t_prod/w_1920,c_limit,f_auto,q_auto/d0637719-fb63-4a84-bb02-f6a1acb2523f/air-max-90-shoes.png')">
+          <img src="https://static.nike.com/a/images/t_prod/w_600,c_limit,f_auto,q_auto/d0637719-fb63-4a84-bb02-f6a1acb2523f/air-max-90-shoes.png" alt="Air Max 90">
+        </div>
+
+
+          <div class="small-img" onclick="changeShoe('https://static.nike.com/a/images/t_prod/w_1920,c_limit,f_auto,q_auto/f3fddbb4-cde7-423a-9e4a-38ac5e647a00/air-max-97-shoes.png')">
+          <img src="https://static.nike.com/a/images/t_prod/w_600,c_limit,f_auto,q_auto/f3fddbb4-cde7-423a-9e4a-38ac5e647a00/air-max-97-shoes.png" alt="Air Max 97">
+        </div>
+
+
+        <div class="small-img" onclick="changeShoe('https://static.nike.com/a/images/t_prod/w_1920,c_limit,f_auto,q_auto/6ad75cb4-4de8-49da-b6a7-b8d67aa13dd2/dunk-low-retro-shoes.png')">
+          <img src="https://static.nike.com/a/images/t_prod/w_600,c_limit,f_auto,q_auto/6ad75cb4-4de8-49da-b6a7-b8d67aa13dd2/dunk-low-retro-shoes.png" alt="Dunk Low">
+        </div>
+
+
+        </div>
+
+    </div>
+
+   </div>
+
+
+
+  <footer>
+    &copy; 2025 NIKE SPORTS AIR | Tüm haklar saklıdır.
+  </footer>
+
+
+
+  <div class="alert" id="cartAlert">
+    ✅ Ürün sepete eklendi!
+  </div>
+ 
+<script src="script.js"></script>
+
+</body>
+</html>
